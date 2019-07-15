@@ -1,4 +1,4 @@
-# Firestore
+## Firestore
 
 ```
 service cloud.firestore {
@@ -23,7 +23,7 @@ service cloud.firestore {
 }
 ```
 
-# Storage
+## Storage
 
 ```
 service firebase.storage {
