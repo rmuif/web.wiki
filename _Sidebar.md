@@ -1,4 +1,4 @@
-- [Features]()
+- [Features](https://github.com/Phoqe/react-material-ui-firebase/wiki/Features)
 - Customization
   - [Changing the Name and URL](https://github.com/Phoqe/react-material-ui-firebase/wiki/Changing-the-Name-and-URL)
   - [Overriding Firebase Error Messages](https://github.com/Phoqe/react-material-ui-firebase/wiki/Overriding-Firebase-Error-Messages)
