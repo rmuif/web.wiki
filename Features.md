@@ -10,7 +10,7 @@
 - User (extension of [`firebase.User`](https://firebase.google.com/docs/reference/js/firebase.User))
   - First name
   - Last name
-  - Username (overrides [`firebase.User.displayName`](https://firebase.google.com/docs/reference/js/firebase.User#display-name))
+  - Username (priority over [`firebase.User.displayName`](https://firebase.google.com/docs/reference/js/firebase.User#display-name))
   - Theme
     - Primary color
     - Secondary color
