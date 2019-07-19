@@ -1,0 +1,8 @@
+- [Features]()
+- Customization
+  - [Changing the Name and URL](https://github.com/Phoqe/react-material-ui-firebase/wiki/Changing-the-Name-and-URL)
+  - [Overriding Firebase Error Messages](https://github.com/Phoqe/react-material-ui-firebase/wiki/Overriding-Firebase-Error-Messages)
+  - [Setting Default Avatars](https://github.com/Phoqe/react-material-ui-firebase/wiki/Setting-Default-Avatars)
+- Advanced
+  - [The User Object](https://github.com/Phoqe/react-material-ui-firebase/wiki/The-User-Object)
+  - [Firebase Security Rules](https://github.com/Phoqe/react-material-ui-firebase/wiki/Firebase-Security-Rules)
