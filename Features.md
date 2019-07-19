@@ -1,1 +1,37 @@
-- 
+- Authentication
+  - E-mail address and password
+  - Providers
+    - Facebook
+    - GitHub
+    - Google
+    - Microsoft
+    - Twitter
+    - Yahoo
+- User (extension of [`firebase.User`](https://firebase.google.com/docs/reference/js/firebase.User))
+  - First name
+  - Last name
+  - Username (used instead of [`firebase.User.displayName`](https://firebase.google.com/docs/reference/js/firebase.User#display-name))
+  - Theme
+    - Primary color
+    - Secondary color
+    - Dark theme
+- Settings
+  - Account
+    - Avatar (image upload)
+    - First name
+    - Last name
+    - Username
+    - Delete account
+  - Appearance
+    - Primary color
+    - Secondary color
+    - Dark theme
+  - Connections
+    - Facebook
+    - GitHub
+    - Google
+    - Microsoft
+    - Twitter
+    - Yahoo
+  - Security
+    - Password
