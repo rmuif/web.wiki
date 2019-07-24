@@ -1,3 +1,4 @@
+- [Home](https://github.com/Phoqe/react-material-ui-firebase/wiki/Home)
 - [Features](https://github.com/Phoqe/react-material-ui-firebase/wiki/Features)
 - Customization
   - [Changing the Name and URL](https://github.com/Phoqe/react-material-ui-firebase/wiki/Changing-the-Name-and-URL)
