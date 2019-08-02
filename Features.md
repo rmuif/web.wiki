@@ -17,7 +17,7 @@
     - Dark theme
 - Settings
   - Account
-    - Avatar (image upload)
+    - Avatar
     - First name
     - Last name
     - Username
