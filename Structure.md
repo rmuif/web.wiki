@@ -1,79 +1,79 @@
-- **.github**: Issue templates and other files related to the GitHub repository
+- **.github**
   - bug_report.md
   - feature_request.md
   - stale.yml
-- **functions**: [Firebase Cloud Functions](https://firebase.google.com/docs/functions)
+- **functions**
   - .gitignore
   - index.js
   - package-lock.json
   - package.json
-- **public**: Contains the HTML file so you can tweak it, for example, to set the page title
+- **public**
   - favicon.ico
   - index.html
   - manifest.json
-- **src**: For faster rebuilds, only these files are processed by Webpack
-  - **App**: The root of the app where all ends meet
+- **src**
+  - **App**
     - App.js
     - App.test.js
-  - **DialogHost**: DOM host and visibility manager for dialogs forwarded from the root
+  - **DialogHost**
     - DialogHost.js
     - DialogHost.test.js
-  - **Router**: Manages the content displayed using [React Router](https://reacttraining.com/react-router)
+  - **Router**
     - Router.js
     - Router.test.js
-  - **content**: The content for the routes defined in the router
-    - **HomeContent**: The default route content
+  - **content**
+    - **HomeContent**
       - HomeContent.js
       - HomeContent.test.js
-    - **NotFoundContent**: The content displayed when the route is not found
+    - **NotFoundContent**
       - NotFoundContent.js
       - NotFoundContent.test.js
-  - **dialogs**: All dialogs maintained by the dialog host
-    - **AlertDialog**: Dialog template that interrupt users with urgent information, details, or actions
+  - **dialogs**
+    - **AlertDialog**
       - AlertDialog.js
       - AlertDialog.test.js
-    - **ConfirmationDialog**: Dialog template that give users the ability to provide final confirmation of a choice before committing to it
+    - **ConfirmationDialog**
       - ConfirmationDialog.js
       - ConfirmationDialog.test.js
-    - **SettingsDialog**: Custom dialog for settings where the user can customise their profile and more
+    - **SettingsDialog**
       - SettingsDialog.js
       - SettingsDialog.test.js
-    - **SignInDialog**: Custom dialog for signing in users, includes social sign-in options
+    - **SignInDialog**
       - SignInDialog.js
       - SignInDialog.test.js
-    - **SignUpDialog**: Custom dialog for signing up users, also includes social sign-in options
+    - **SignUpDialog**
       - SignUpDialog.js
       - SignUpDialog.test.js
-    - **SimpleDialog**: Dialog template that can display items that are immediately actionable when selected, they don’t have text buttons
+    - **SimpleDialog**
       - SimpleDialog.js
       - SimpleDialog.test.js
-  - **layout**: Screens and components which do not qualify as a ”content“ route
-    - **AuthProviderList**: A list of social sign-in options
+  - **layout**
+    - **AuthProviderList**
       - AuthProviderList.js
       - AuthProviderList.test.js
-    - **Bar**: The main app bar
+    - **Bar**
       - Bar.js
       - Bar.test.js
-    - **EmptyState**: Empty state container based on the [Material Design article on Empty states](https://material.io/design/communication/empty-states.html)
+    - **EmptyState**
       - EmptyState.js
       - EmptyState.test.js
-    - **LaunchScreen**: Launch screen container based on the [Material Design article on Launch screen](https://material.io/design/communication/launch-screen.html)
+    - **LaunchScreen**
       - LaunchScreen.js
       - LaunchScreen.test.js
-    - **Profile**: Deprecated component showing avatar and name
+    - **Profile**
       - Profile.js
       - Profile.test.js
-  - **tabs**: These tabs are used in the settings dialog mainly
-    - **AccountTab**: The tab where the user can customise their account info
+  - **tabs**
+    - **AccountTab**
       - AccountTab.js
       - AccountTab.test.js
-    - **AppearanceTab**: Change the look and feel of the app
+    - **AppearanceTab**
       - AppearanceTab.js
       - AppearanceTab.test.js
-    - **ConnectionsTab**: Add or remove connections to social accounts
+    - **ConnectionsTab**
       - ConnectionsTab.js
       - ConnectionsTab.test.js
-    - **SecurityTab**: Change security settings for your account such as your password
+    - **SecurityTab**
       - SecurityTab.js
       - SecurityTab.test.js
   - auth.js
