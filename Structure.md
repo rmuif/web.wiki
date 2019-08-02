@@ -1,98 +1,98 @@
 - **.github**
-  - bug_report.md
-  - feature_request.md
-  - stale.yml
+  - `bug_report.md`
+  - `feature_request.md`
+  - `stale.yml`
 - **functions**
-  - .gitignore
-  - index.js
-  - package-lock.json
-  - package.json
+  - `.gitignore`
+  - `index.js`
+  - `package-lock.json`
+  - `package.json`
 - **public**
-  - favicon.ico
-  - index.html
-  - manifest.json
+  - `favicon.ico`
+  - `index.html`
+  - `manifest.json`
 - **src**
   - **App**
-    - App.js
-    - App.test.js
+    - `App.js`
+    - `App.test.js`
   - **DialogHost**
-    - DialogHost.js
-    - DialogHost.test.js
+    - `DialogHost.js`
+    - `DialogHost.test.js`
   - **Router**
-    - Router.js
-    - Router.test.js
+    - `Router.js`
+    - `Router.test.js`
   - **content**
     - **HomeContent**
-      - HomeContent.js
-      - HomeContent.test.js
+      - `HomeContent.js`
+      - `HomeContent.test.js`
     - **NotFoundContent**
-      - NotFoundContent.js
-      - NotFoundContent.test.js
+      - `NotFoundContent.js`
+      - `NotFoundContent.test.js`
   - **dialogs**
     - **AlertDialog**
-      - AlertDialog.js
-      - AlertDialog.test.js
+      - `AlertDialog.js`
+      - `AlertDialog.test.js`
     - **ConfirmationDialog**
-      - ConfirmationDialog.js
-      - ConfirmationDialog.test.js
+      - `ConfirmationDialog.js`
+      - `ConfirmationDialog.test.js`
     - **SettingsDialog**
-      - SettingsDialog.js
-      - SettingsDialog.test.js
+      - `SettingsDialog.js`
+      - `SettingsDialog.test.js`
     - **SignInDialog**
-      - SignInDialog.js
-      - SignInDialog.test.js
+      - `SignInDialog.js`
+      - `SignInDialog.test.js`
     - **SignUpDialog**
-      - SignUpDialog.js
-      - SignUpDialog.test.js
+      - `SignUpDialog.js`
+      - `SignUpDialog.test.js`
     - **SimpleDialog**
-      - SimpleDialog.js
-      - SimpleDialog.test.js
+      - `SimpleDialog.js`
+      - `SimpleDialog.test.js`
   - **layout**
     - **AuthProviderList**
-      - AuthProviderList.js
-      - AuthProviderList.test.js
+      - `AuthProviderList.js`
+      - `AuthProviderList.test.js`
     - **Bar**
-      - Bar.js
-      - Bar.test.js
+      - `Bar.js`
+      - `Bar.test.js`
     - **EmptyState**
-      - EmptyState.js
-      - EmptyState.test.js
+      - `EmptyState.js`
+      - `EmptyState.test.js`
     - **LaunchScreen**
-      - LaunchScreen.js
-      - LaunchScreen.test.js
+      - `LaunchScreen.js`
+      - `LaunchScreen.test.js`
     - **Profile**
-      - Profile.js
-      - Profile.test.js
+      - `Profile.js`
+      - `Profile.test.js`
   - **tabs**
     - **AccountTab**
-      - AccountTab.js
-      - AccountTab.test.js
+      - `AccountTab.js`
+      - `AccountTab.test.js`
     - **AppearanceTab**
-      - AppearanceTab.js
-      - AppearanceTab.test.js
+      - `AppearanceTab.js`
+      - `AppearanceTab.test.js`
     - **ConnectionsTab**
-      - ConnectionsTab.js
-      - ConnectionsTab.test.js
+      - `ConnectionsTab.js`
+      - `ConnectionsTab.test.js`
     - **SecurityTab**
-      - SecurityTab.js
-      - SecurityTab.test.js
-  - auth.js
-  - colors.js
-  - constraints.json
-  - firebase.js
-  - index.css
-  - index.js
-  - serviceWorker.js
-  - settings.js
-- .firebaserc
-- .gitignore
-- .travis.yml
-- CODE_OF_CONDUCT.md
-- LICENSE.md
-- README.md
-- firebase.json
-- firestore.indexes.json
-- firestore.rules
-- package.json
-- storage.rules
-- yarn.lock
+      - `SecurityTab.js`
+      - `SecurityTab.test.js`
+  - `auth.js`
+  - `colors.js`
+  - `constraints.json`
+  - `firebase.js`
+  - `index.css`
+  - `index.js`
+  - `serviceWorker.js`
+  - `settings.js`
+- `.firebaserc`
+- `.gitignore`
+- `.travis.yml`
+- `CODE_OF_CONDUCT.md`
+- `LICENSE.md`
+- `README.md`
+- `firebase.json`
+- `firestore.indexes.json`
+- `firestore.rules`
+- `package.json`
+- `storage.rules`
+- `yarn.lock`
