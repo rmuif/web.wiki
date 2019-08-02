@@ -1,79 +1,81 @@
-- **.github**
+For faster rebuilds, only files inside `src` are processed by Webpack.
+
+- **.github/**
   - bug_report.md
   - feature_request.md
   - stale.yml
-- **functions**
+- **functions/**
   - .gitignore
   - index.js
   - package-lock.json
   - package.json
-- **public**
+- **public/**
   - favicon.ico
   - index.html
   - manifest.json
-- **src**
-  - **App**
+- **src/**
+  - **App/**
     - App.js
     - App.test.js
-  - **DialogHost**
+  - **DialogHost/**
     - DialogHost.js
     - DialogHost.test.js
-  - **Router**
+  - **Router/**
     - Router.js
     - Router.test.js
-  - **content**
-    - **HomeContent**
+  - **content/**
+    - **HomeContent/**
       - HomeContent.js
       - HomeContent.test.js
-    - **NotFoundContent**
+    - **NotFoundContent/**
       - NotFoundContent.js
       - NotFoundContent.test.js
-  - **dialogs**
-    - **AlertDialog**
+  - **dialogs/**
+    - **AlertDialog/**
       - AlertDialog.js
       - AlertDialog.test.js
-    - **ConfirmationDialog**
+    - **ConfirmationDialog/**
       - ConfirmationDialog.js
       - ConfirmationDialog.test.js
-    - **SettingsDialog**
+    - **SettingsDialog/**
       - SettingsDialog.js
       - SettingsDialog.test.js
-    - **SignInDialog**
+    - **SignInDialog/**
       - SignInDialog.js
       - SignInDialog.test.js
-    - **SignUpDialog**
+    - **SignUpDialog/**
       - SignUpDialog.js
       - SignUpDialog.test.js
-    - **SimpleDialog**
+    - **SimpleDialog/**
       - SimpleDialog.js
       - SimpleDialog.test.js
-  - **layout**
-    - **AuthProviderList**
+  - **layout/**
+    - **AuthProviderList/**
       - AuthProviderList.js
       - AuthProviderList.test.js
-    - **Bar**
+    - **Bar/**
       - Bar.js
       - Bar.test.js
-    - **EmptyState**
+    - **EmptyState/**
       - EmptyState.js
       - EmptyState.test.js
-    - **LaunchScreen**
+    - **LaunchScreen/**
       - LaunchScreen.js
       - LaunchScreen.test.js
-    - **Profile**
+    - **Profile/**
       - Profile.js
       - Profile.test.js
-  - **tabs**
-    - **AccountTab**
+  - **tabs/**
+    - **AccountTab/**
       - AccountTab.js
       - AccountTab.test.js
-    - **AppearanceTab**
+    - **AppearanceTab/**
       - AppearanceTab.js
       - AppearanceTab.test.js
-    - **ConnectionsTab**
+    - **ConnectionsTab/**
       - ConnectionsTab.js
       - ConnectionsTab.test.js
-    - **SecurityTab**
+    - **SecurityTab/**
       - SecurityTab.js
       - SecurityTab.test.js
   - auth.js
