@@ -1,5 +1,3 @@
-For faster rebuilds, only files inside `src` are processed by Webpack.
-
 - **.github/**
   - bug_report.md
   - feature_request.md
