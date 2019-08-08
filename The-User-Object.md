@@ -3,6 +3,7 @@ React + Material-UI + Firebase provides an additional layer on top of [`firebase
 - `firstName`
 - `lastName`
 - `username` (priority over [`firebase.User.displayName`](https://firebase.google.com/docs/reference/js/firebase.User#display-name))
+- `changedPassword` (present if the user has changed their password)
 - `theme`
   - `primaryColor`
   - `secondaryColor`
