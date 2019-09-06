@@ -1,6 +1,6 @@
 My name is Linus Långberg and I am the sole maintainer of React + Material-UI + Firebase. I come from a background consisting of software, mobile, and web development.
 
-I have been profoundly interested in Material Design ever since its inception in the Android operating system. The eco-system has always been very bewildering as there was never a go-to framework for any platform, that made me think that the concept existed only in mind and in digital design toolkits.
+I have been profoundly interested in Material Design ever since its inception in the Android operating system. The eco-system has always been very bewildering as there was never a go-to framework for any platform. That made me believe that the concept existed only in mind and in digital design toolkits.
 
 It wasn‘t until I discovered AngularJS Material that my views on Material Design began changing and when moving to React I was convinced that Material-UI was one of the best things that ever happened to Material Design for the web. It really brings out the best of the spec and fulfils the mission that Material Design can be used in real-world applications.
 
