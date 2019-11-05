@@ -1,4 +1,4 @@
-If you don‘t have the time to create an account and experience the [demo](https://phoqe.me/react-material-ui-firebase) yourself, there are some screenshots of the template below. These images may or may not be up-to-date and may reflect a previous or future version of React + Material-UI + Firebase, they may also be incomplete and not represent the complete version of the template.
+If you don‘t have the time to create an account and experience the demo yourself, there are some screenshots of the template below. These images may or may not be up-to-date and may reflect a previous or future version of React + Material-UI + Firebase, they may also be incomplete and not represent the complete version of the template.
 
 ***
 
